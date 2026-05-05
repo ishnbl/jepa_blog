@@ -242,4 +242,4 @@ The trajectory is clear: by grounding SSL in rigorous statistical theory rather 
 
 ---
 
-*Based on the LeJEPA presentation by Ishaan Bansal, VLG @ IIT Roorkee.*
+*Based on the LeJEPA presentation by Ishaan Bansal @ IIT Roorkee.*
